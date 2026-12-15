@@ -13,72 +13,80 @@
 <link rel="canonical" href="https://trohit920.github.io/blog/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="blog.css">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#F3F4F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' fill='%23000'/%3E%3C/svg%3E">
 </head>
 <body>
-
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/">rohit<span>.</span>thakur</a>
-    <div class="navlinks">
-      <a href="/#projects">Projects</a>
-      <a href="/blog/" class="active">Blog</a>
-      <a href="/#contact">Contact</a>
-    </div>
+    <a class="site-name" href="/">Rohit Thakur</a>
+    <nav aria-label="Main"><ul class="site-nav">
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/blog/" aria-current="page">Writing</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul></nav>
   </div>
-</nav>
+</header>
 
-<main>
-  <div class="read wrap">
-    <div class="eyebrow">Blog</div>
+<main id="main">
+  <div class="wrap"><div class="post-index">
     <h1>When should a model be trusted?</h1>
     <p class="lede">Each post takes one version of that question and answers it with a measured result: the setup, the number, the surprise, and what I would do about it in production.</p>
 
     <ul class="post-list">
       <li>
-        <div class="eyebrow"><time datetime="2026-11-20">20 Nov 2026</time> &middot; Career</div>
+        <p class="meta"><time datetime="2026-11-20">20 Nov 2026</time><span>Career</span></p>
         <h2><a href="one-question-nine-years/">From dashcam ADAS to LLM evaluation: one question for nine years</a></h2>
         <p>Dashcam ADAS, edge vision on factory and railway hardware, LLM agents in manufacturing: three jobs that kept asking when a model's output deserves to be acted on.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-20">20 Nov 2026</time> &middot; Engineering management</div>
+        <p class="meta"><time datetime="2026-11-20">20 Nov 2026</time><span>Engineering management</span></p>
         <h2><a href="ai-delivery-under-safe/">Running AI delivery under SAFe: what I'd keep and what I'd drop</a></h2>
         <p>SAFe was built for work whose risk is in execution. Model work carries its risk in the unknown. Keep PI planning and system demos; plan experiments as time-boxed questions, not accuracy promises.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-20">20 Nov 2026</time> &middot; Recommenders</div>
+        <p class="meta"><time datetime="2026-11-20">20 Nov 2026</time><span>Recommenders</span></p>
         <h2><a href="recommender-wins-retrieval/">Where do recommender wins actually come from?</a></h2>
         <p>The retriever did most of the work. The second stage added 12% NDCG@10 for 67x the median latency, and the ranker's top feature appears to be partly an artifact of how I built its training data.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-20">20 Nov 2026</time> &middot; Engineering leadership</div>
+        <p class="meta"><time datetime="2026-11-20">20 Nov 2026</time><span>Engineering leadership</span></p>
         <h2><a href="leading-ai-augmented-build/">Leading an AI-augmented build</a></h2>
         <p>Coding agents wrote most of the code for a live 3D browser game. What I owned: the brief, the gates, separate review for every change, and disputes settled by measurement.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-20">20 Nov 2026</time> &middot; Edge inference</div>
+        <p class="meta"><time datetime="2026-11-20">20 Nov 2026</time><span>Edge inference</span></p>
         <h2><a href="int8-slower-edge-dms/">INT8 made my models 6 to 11 times slower</a></h2>
         <p>Dynamic INT8 made two small driver-monitoring classifiers 3.6 times smaller and much slower on CPU. For backbones this small, quantization speed has to be measured, not assumed.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-19">19 Nov 2026</time> &middot; RAG &middot; Access control</div>
+        <p class="meta"><time datetime="2026-11-19">19 Nov 2026</time><span>RAG, Access control</span></p>
         <h2><a href="rag-access-control-wrong-answers/">Zero leaks, two wrong answers</a></h2>
         <p>Access control kept every confidential passage away from the model. An under-clearance user still got confident, cited, wrong answers, and a similarity gate cannot catch the plausible ones.</p>
       </li>
       <li>
-        <div class="eyebrow"><time datetime="2026-11-19">19 Nov 2026</time> &middot; LLM evaluation</div>
+        <p class="meta"><time datetime="2026-11-19">19 Nov 2026</time><span>LLM evaluation</span></p>
         <h2><a href="llm-uncertainty-free-signal/">The free uncertainty signal kept up with the expensive one</a></h2>
         <p>A single forward pass matched 10-sample semantic entropy at catching a local LLM's wrong answers. The NLI step meant to help was merging answers that disagree.</p>
       </li>
     </ul>
-  </div>
+  </div></div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div>Rohit Thakur &middot; Seoul, South Korea</div>
-    <div class="mono">built from scratch &middot; no frameworks</div>
+    <ul>
+      <li><a href="https://trohit920.github.io">trohit920.github.io</a></li>
+      <li><a href="https://github.com/trohit920">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a></li>
+      <li><a href="mailto:trohit920@gmail.com">trohit920@gmail.com</a></li>
+      <li><a href="/Rohit_Thakur_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+    <p>Rohit Thakur, Seoul, South Korea.</p>
   </div>
 </footer>
 </body>

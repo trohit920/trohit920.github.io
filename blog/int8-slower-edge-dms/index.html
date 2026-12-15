@@ -13,27 +13,30 @@
 <link rel="canonical" href="https://trohit920.github.io/blog/int8-slower-edge-dms/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../blog.css">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#F3F4F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' fill='%23000'/%3E%3C/svg%3E">
 </head>
 <body>
-
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/">rohit<span>.</span>thakur</a>
-    <div class="navlinks">
-      <a href="/#projects">Projects</a>
-      <a href="/blog/" class="active">Blog</a>
-      <a href="/#contact">Contact</a>
-    </div>
+    <a class="site-name" href="/">Rohit Thakur</a>
+    <nav aria-label="Main"><ul class="site-nav">
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/blog/" aria-current="page">Writing</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul></nav>
   </div>
-</nav>
+</header>
 
-<main>
-  <article class="read wrap">
-    <div class="eyebrow">Edge inference &middot; Quantization &middot; Driver monitoring</div>
+<main id="main">
+  <div class="wrap"><article class="post">
+    <p class="topic">Edge inference, Quantization, Driver monitoring</p>
     <h1>INT8 made my models 6 to 11 times slower</h1>
-    <p class="byline">Rohit Thakur &middot; <time datetime="2026-11-20">20 November 2026</time> &middot; 6 min read</p>
+    <p class="byline">Rohit Thakur, <time datetime="2026-11-20">20 November 2026</time>, 6 min read</p>
 
     <p class="lede">I quantized two small vision models to INT8 for an in-cabin driver-monitoring project, expecting them to get faster. They got 3.6 times smaller and between 6 and 11 times slower on CPU. The quantization did what dynamic mode does. My assumption about what it was for did not.</p>
 
@@ -94,15 +97,21 @@
 
     <div class="post-foot">
       <p>Code, benchmark script and saved results: <a href="https://github.com/trohit920/cabinsense">github.com/trohit920/cabinsense</a>. Previous post: <a href="/blog/rag-access-control-wrong-answers/">Zero leaks, two wrong answers</a>.</p>
-      <p><a href="/blog/">&larr; All posts</a></p>
+      <p><a href="/blog/">All posts</a></p>
     </div>
-  </article>
+  </article></div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div>Rohit Thakur &middot; Seoul, South Korea</div>
-    <div class="mono">built from scratch &middot; no frameworks</div>
+    <ul>
+      <li><a href="https://trohit920.github.io">trohit920.github.io</a></li>
+      <li><a href="https://github.com/trohit920">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a></li>
+      <li><a href="mailto:trohit920@gmail.com">trohit920@gmail.com</a></li>
+      <li><a href="/Rohit_Thakur_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+    <p>Rohit Thakur, Seoul, South Korea.</p>
   </div>
 </footer>
 </body>

@@ -13,27 +13,30 @@
 <link rel="canonical" href="https://trohit920.github.io/blog/llm-uncertainty-free-signal/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../blog.css">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#F3F4F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' fill='%23000'/%3E%3C/svg%3E">
 </head>
 <body>
-
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/">rohit<span>.</span>thakur</a>
-    <div class="navlinks">
-      <a href="/#projects">Projects</a>
-      <a href="/blog/" class="active">Blog</a>
-      <a href="/#contact">Contact</a>
-    </div>
+    <a class="site-name" href="/">Rohit Thakur</a>
+    <nav aria-label="Main"><ul class="site-nav">
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/blog/" aria-current="page">Writing</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul></nav>
   </div>
-</nav>
+</header>
 
-<main>
-  <article class="read wrap">
-    <div class="eyebrow">LLM evaluation &middot; Uncertainty</div>
+<main id="main">
+  <div class="wrap"><article class="post">
+    <p class="topic">LLM evaluation, Uncertainty</p>
     <h1>The free uncertainty signal kept up with the expensive one</h1>
-    <p class="byline">Rohit Thakur &middot; <time datetime="2026-11-19">19 November 2026</time> &middot; 5 min read</p>
+    <p class="byline">Rohit Thakur, <time datetime="2026-11-19">19 November 2026</time>, 5 min read</p>
 
     <p class="lede">I wanted to know whether a small local LLM can tell when it is about to be wrong, and how much that knowledge costs. The method everyone reaches for, semantic entropy, takes ten extra generations and an NLI model. A number you get for free from the answer you were already generating did about as well. The interesting part is why.</p>
 
@@ -119,15 +122,21 @@
 
     <div class="post-foot">
       <p>Code, per-question records and the full report: <a href="https://github.com/trohit920/llm-uncertainty-quantification">github.com/trohit920/llm-uncertainty-quantification</a>.</p>
-      <p><a href="/blog/">&larr; All posts</a></p>
+      <p><a href="/blog/">All posts</a></p>
     </div>
-  </article>
+  </article></div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div>Rohit Thakur &middot; Seoul, South Korea</div>
-    <div class="mono">built from scratch &middot; no frameworks</div>
+    <ul>
+      <li><a href="https://trohit920.github.io">trohit920.github.io</a></li>
+      <li><a href="https://github.com/trohit920">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a></li>
+      <li><a href="mailto:trohit920@gmail.com">trohit920@gmail.com</a></li>
+      <li><a href="/Rohit_Thakur_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+    <p>Rohit Thakur, Seoul, South Korea.</p>
   </div>
 </footer>
 </body>

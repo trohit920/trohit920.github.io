@@ -3,998 +3,280 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rohit Thakur — AI/ML Engineering Lead</title>
+<title>Rohit Thakur &mdash; AI/ML Engineering Lead</title>
 <meta name="description" content="AI/ML engineering lead with 9+ years building and leading production AI: agentic LLM systems with measured evaluation, real-time edge computer vision, manufacturing analytics, and AI-augmented delivery. Seoul, South Korea.">
 <meta name="author" content="Rohit Thakur">
-<meta property="og:title" content="Rohit Thakur — AI/ML Engineering Lead">
+<meta property="og:title" content="Rohit Thakur &mdash; AI/ML Engineering Lead">
 <meta property="og:description" content="AI/ML engineering lead: agentic LLM systems, uncertainty quantification, and real-time edge vision. 9+ years shipping production AI and leading the teams that build it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trohit920.github.io">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📐</text></svg>">
-<style>
-:root{
-  --bg:#07080a; --bg-1:#0e1014; --bg-2:#14171d; --line:#22262e; --line-2:#2f3542;
-  --ink:#eef1f6; --ink-2:#a8b0bd; --ink-3:#6b7482;
-  --blue:#3d8ef0;   --blue-rgb:61,142,240;
-  --aqua:#19b283;   --aqua-rgb:25,178,131;
-  --orange:#e8682e; --orange-rgb:232,104,46;
-  --yellow:#dc9a09; --yellow-rgb:220,154,9;
-  --violet:#9d92f5; --violet-rgb:157,146,245;
-  --pink:#e4618f;   --pink-rgb:228,97,143;
-  --sec:var(--blue); --sec-rgb:var(--blue-rgb);
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
-  --sans:'Inter',system-ui,-apple-system,sans-serif;
-  --maxw:1140px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{
-  margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
-  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-/* ambient field so the page is never a flat void */
-body::before{
-  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:
-    radial-gradient(1100px 680px at 8% -8%, rgba(61,142,240,.16), transparent 62%),
-    radial-gradient(900px 620px at 95% 2%, rgba(157,146,245,.13), transparent 64%),
-    radial-gradient(760px 520px at 50% 120%, rgba(25,178,131,.07), transparent 66%);
-}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
-:focus-visible{outline:2px solid var(--sec);outline-offset:3px;border-radius:3px}
-
-/* ---------- nav ---------- */
-nav{
-  position:sticky;top:0;z-index:60;background:rgba(7,8,10,.78);
-  backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line);
-}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-.brand{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--ink);letter-spacing:.02em;white-space:nowrap}
-.brand span{color:var(--blue)}
-.navlinks{display:flex;gap:4px;align-items:center}
-.navlinks a{
-  font-size:13.5px;color:var(--ink-2);font-weight:500;padding:6px 11px;border-radius:7px;
-  transition:color .18s,background .18s;white-space:nowrap;
-}
-.navlinks a:hover{color:var(--ink);background:rgba(255,255,255,.055);text-decoration:none}
-.navlinks a.active{color:var(--ink);background:rgba(var(--sec-rgb),.15);
-  box-shadow:inset 0 0 0 1px rgba(var(--sec-rgb),.3)}
-.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:transparent}
-.progress i{display:block;height:100%;width:0;
-  background:linear-gradient(90deg,var(--blue),var(--violet) 48%,var(--aqua));
-  box-shadow:0 0 12px rgba(61,142,240,.6);transition:width .1s linear}
-
-/* ---------- hero ---------- */
-.hero{padding:86px 0 70px;position:relative;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;left:50%;top:-320px;width:1200px;height:760px;
-  transform:translateX(-50%);z-index:-1;pointer-events:none;filter:blur(12px);
-  background:
-    radial-gradient(closest-side, rgba(61,142,240,.20), transparent 72%),
-    radial-gradient(closest-side at 70% 42%, rgba(157,146,245,.17), transparent 70%),
-    radial-gradient(closest-side at 26% 60%, rgba(25,178,131,.13), transparent 70%);
-}
-.eyebrow{
-  font-family:var(--mono);font-size:12px;color:var(--aqua);letter-spacing:.14em;
-  text-transform:uppercase;margin-bottom:20px;display:inline-flex;align-items:center;gap:9px;
-  padding:6px 13px 6px 11px;border-radius:999px;
-  background:rgba(var(--aqua-rgb),.10);border:1px solid rgba(var(--aqua-rgb),.30);
-}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--aqua);
-  box-shadow:0 0 0 0 rgba(25,178,131,.7);animation:pulse 2.4s infinite}
-@keyframes pulse{
-  0%{box-shadow:0 0 0 0 rgba(25,178,131,.55)}
-  70%{box-shadow:0 0 0 9px rgba(25,178,131,0)}
-  100%{box-shadow:0 0 0 0 rgba(25,178,131,0)}
-}
-h1{font-size:clamp(2.5rem,6.2vw,4.25rem);line-height:1.04;margin:0 0 20px;
-  font-weight:800;letter-spacing:-.032em}
-h1 .grad{background:linear-gradient(103deg,var(--blue),var(--violet) 52%,var(--aqua));
-  -webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{font-size:clamp(1.02rem,2.1vw,1.24rem);color:var(--ink-2);max-width:62ch;margin:0 0 32px}
-.tagline b{color:var(--ink);font-weight:600}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:54px}
-.btn{
-  display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;
-  font-size:14px;font-weight:600;border:1px solid var(--line-2);
-  background:rgba(20,23,29,.7);color:var(--ink);transition:.18s;font-family:var(--sans);
-}
-.btn:hover{text-decoration:none;border-color:rgba(var(--blue-rgb),.6);transform:translateY(-2px);
-  box-shadow:0 10px 26px -14px rgba(var(--blue-rgb),.8)}
-.btn.primary{background:linear-gradient(135deg,var(--blue),#5f6fe8);border-color:transparent;color:#fff;
-  box-shadow:0 10px 30px -12px rgba(61,142,240,.75)}
-.btn.primary:hover{filter:brightness(1.08);box-shadow:0 14px 34px -12px rgba(61,142,240,.9)}
-
-/* ---------- live uncertainty panel ---------- */
-.panel{
-  border:1px solid var(--line-2);border-radius:16px;overflow:hidden;position:relative;
-  background:linear-gradient(180deg,rgba(20,23,29,.92),rgba(8,9,11,.92));
-  box-shadow:0 26px 60px -34px rgba(61,142,240,.55);
-}
-.panel::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:16px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.055)}
-.panel-head{
-  display:flex;align-items:center;justify-content:space-between;gap:14px;
-  padding:13px 17px;border-bottom:1px solid var(--line);flex-wrap:wrap;
-}
-.panel-title{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);letter-spacing:.09em;text-transform:uppercase}
-.readouts{display:flex;gap:20px;flex-wrap:wrap}
-.readout{font-family:var(--mono);font-size:12px;color:var(--ink-3);display:flex;align-items:center;gap:7px}
-.readout b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;min-width:42px;display:inline-block}
-.meter{width:52px;height:5px;border-radius:3px;background:var(--bg-2);overflow:hidden}
-.meter i{display:block;height:100%;border-radius:3px;transition:width .35s ease}
-canvas{display:block;width:100%;height:160px}
-.panel-foot{padding:11px 17px;border-top:1px solid var(--line);
-  font-family:var(--mono);font-size:11px;color:var(--ink-3)}
-
-/* ---------- metric strip ---------- */
-.metrics{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));
-  gap:12px;margin-top:46px;
-}
-.metric{
-  background:linear-gradient(170deg,rgba(20,23,29,.92),rgba(12,14,18,.92));
-  border:1px solid var(--line);border-radius:13px;padding:20px 18px;position:relative;
-  overflow:hidden;transition:.2s;
-}
-.metric::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;
-  background:linear-gradient(90deg,var(--c),transparent)}
-.metric:hover{transform:translateY(-3px);border-color:rgba(var(--c-rgb),.45);
-  box-shadow:0 16px 36px -22px rgba(var(--c-rgb),.9)}
-.metric .n{font-family:var(--mono);font-size:1.85rem;font-weight:600;letter-spacing:-.025em;
-  line-height:1;color:var(--c)}
-.metric .l{font-size:12.5px;color:var(--ink-3);margin-top:9px;line-height:1.4}
-
-/* ---------- sections ---------- */
-section{padding:88px 0;position:relative;isolation:isolate}
-section::before{
-  content:"";position:absolute;left:0;right:0;top:0;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(var(--sec-rgb),.65) 20%,rgba(var(--sec-rgb),.16) 58%,transparent);
-}
-section::after{
-  content:"";position:absolute;left:0;right:0;top:0;height:460px;z-index:-1;pointer-events:none;
-  background:radial-gradient(820px 340px at 16% 0%, rgba(var(--sec-rgb),.11), transparent 68%);
-}
-#work{--sec:var(--blue);--sec-rgb:var(--blue-rgb)}
-#projects{--sec:var(--aqua);--sec-rgb:var(--aqua-rgb)}
-#stack{--sec:var(--violet);--sec-rgb:var(--violet-rgb)}
-#research{--sec:var(--yellow);--sec-rgb:var(--yellow-rgb)}
-#contact{--sec:var(--orange);--sec-rgb:var(--orange-rgb)}
-#projects,#research{background:linear-gradient(180deg,rgba(255,255,255,.022),transparent 46%)}
-.sec-head{margin-bottom:42px}
-.sec-num{
-  font-family:var(--mono);font-size:12px;color:var(--sec);letter-spacing:.1em;margin-bottom:12px;
-  display:inline-flex;align-items:center;gap:11px;
-}
-.sec-num::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--sec);
-  box-shadow:0 0 12px rgba(var(--sec-rgb),.8)}
-h2{font-size:clamp(1.7rem,3.6vw,2.3rem);margin:0 0 12px;font-weight:700;letter-spacing:-.025em}
-.sec-sub{color:var(--ink-2);max-width:64ch;margin:0}
-
-/* ---------- cards ---------- */
-.grid{display:grid;gap:18px}
-.g2{grid-template-columns:repeat(auto-fit,minmax(min(430px,100%),1fr));align-items:start}
-.g3{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
-.card{
-  --c:var(--sec);--c-rgb:var(--sec-rgb);--padx:26px;--padt:26px;
-  background:linear-gradient(168deg,rgba(20,23,29,.9),rgba(11,13,17,.9));
-  border:1px solid var(--line);border-radius:15px;
-  padding:var(--padt) var(--padx) 24px;
-  transition:.22s;position:relative;overflow:hidden;
-}
-.card::after{
-  content:"";position:absolute;left:0;top:0;right:0;height:220px;z-index:0;pointer-events:none;
-  background:radial-gradient(420px 170px at 8% 0%, rgba(var(--c-rgb),.13), transparent 70%);
-}
-.card>*{position:relative;z-index:1}
-.card:hover{transform:translateY(-4px);border-color:rgba(var(--c-rgb),.42);
-  box-shadow:0 22px 52px -26px rgba(var(--c-rgb),.95)}
-.card h3{margin:0 0 7px;font-size:1.12rem;font-weight:650;letter-spacing:-.012em}
-.card .meta{font-family:var(--mono);font-size:11.5px;color:var(--c);opacity:.85;margin-bottom:14px;letter-spacing:.04em}
-.card p{margin:0 0 15px;color:var(--ink-2);font-size:14.5px}
-.card ul{margin:0 0 15px;padding-left:18px;color:var(--ink-2);font-size:14px}
-.card li{margin-bottom:8px}
-.card li::marker{color:rgba(var(--c-rgb),.75)}
-.card li b{color:var(--ink)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{
-  font-family:var(--mono);font-size:11px;padding:4px 10px;border-radius:6px;
-  background:rgba(255,255,255,.035);color:var(--ink-2);border:1px solid var(--line);
-  transition:.16s;
-}
-.card:hover .tag,.skill:hover .tag{border-color:rgba(var(--c-rgb),.3)}
-.tag:hover{color:var(--ink);border-color:rgba(var(--c-rgb),.6);background:rgba(var(--c-rgb),.12)}
-.accent-l{position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c);
-  box-shadow:0 0 18px rgba(var(--c-rgb),.85);z-index:2}
-
-/* ---------- full-bleed screenshot banner at the top of a project card ---------- */
-img{max-width:100%}
-.shot{margin:calc(var(--padt) * -1) calc(var(--padx) * -1) 20px;position:relative}
-.shot img{display:block;width:100%;height:auto;background:var(--bg)}
-.shot figcaption{
-  font-family:var(--mono);font-size:11px;line-height:1.45;color:var(--ink-3);
-  padding:9px var(--padx);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-  background:rgba(7,8,10,.72);
-}
-/* ---------- highlight reel loop above the project grid ---------- */
-.reel{margin:0 0 28px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
-.reel video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
-.reel figcaption{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--ink-3);padding:11px 16px;border-top:1px solid var(--line)}
-.reel figcaption a{color:var(--aqua);white-space:nowrap}
-.src{margin:16px 0 0;font-family:var(--mono);font-size:13px}
-.src a{color:var(--c);display:inline-flex;align-items:center;gap:6px}
-.src a:hover{text-decoration:none;gap:10px}
-
-/* ---------- KPI strip inside a project card ---------- */
-.kpis{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(118px,100%),1fr));
-  gap:1px;background:var(--line);border:1px solid var(--line);border-radius:11px;
-  overflow:hidden;margin:0 0 17px;
-}
-.kpi{background:rgba(8,9,11,.85);padding:13px 14px}
-.kpi b{display:block;font-family:var(--mono);font-size:1.32rem;font-weight:600;
-  line-height:1.05;letter-spacing:-.02em;color:var(--c)}
-.kpi span{display:block;font-size:11.5px;color:var(--ink-3);margin-top:7px;line-height:1.35}
-
-/* ---------- timeline ---------- */
-.tl{position:relative;padding-left:34px}
-.tl::before{content:"";position:absolute;left:6px;top:10px;bottom:10px;width:2px;border-radius:2px;
-  background:linear-gradient(180deg,var(--blue),rgba(157,146,245,.5) 45%,rgba(107,116,130,.25))}
-.tl-item{position:relative;padding-bottom:40px}
-.tl-item:last-child{padding-bottom:0}
-.tl-item::before{
-  content:"";position:absolute;left:-33px;top:7px;width:14px;height:14px;border-radius:50%;
-  background:var(--bg);border:2px solid var(--blue);box-shadow:0 0 0 4px rgba(61,142,240,.16);
-}
-.tl-item.past::before{border-color:var(--ink-3);box-shadow:none}
-.tl-role{font-size:1.12rem;font-weight:650;margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.tl-co{color:var(--blue);font-weight:600}
-.tl-item.past .tl-co{color:var(--violet)}
-.now{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--aqua);background:rgba(var(--aqua-rgb),.12);border:1px solid rgba(var(--aqua-rgb),.35);
-  padding:3px 9px;border-radius:999px}
-.tl-when{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin:6px 0 14px}
-.tl-item ul{margin:0 0 14px;padding-left:18px;color:var(--ink-2);font-size:14.5px}
-.tl-item li{margin-bottom:8px}
-.tl-item li::marker{color:rgba(61,142,240,.7)}
-.tl-item.past li::marker{color:var(--ink-3)}
-.tl-item li b{color:var(--ink);font-weight:600}
-
-/* ---------- skills ---------- */
-.skill{
-  --c:var(--violet);--c-rgb:var(--violet-rgb);
-  background:linear-gradient(168deg,rgba(20,23,29,.9),rgba(11,13,17,.9));
-  border:1px solid var(--line);border-radius:14px;padding:22px;transition:.2s;position:relative;
-  overflow:hidden;
-}
-.skill::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--c),transparent 78%)}
-.skill:hover{transform:translateY(-3px);border-color:rgba(var(--c-rgb),.4);
-  box-shadow:0 20px 46px -26px rgba(var(--c-rgb),.9)}
-.skill h4{margin:0 0 14px;font-size:13px;font-family:var(--mono);color:var(--c);
-  letter-spacing:.07em;text-transform:uppercase}
-
-/* ---------- publications ---------- */
-.pub{border-left:2px solid var(--line);padding:4px 0 4px 20px;margin-bottom:24px;transition:.18s}
-.pub:hover{border-left-color:var(--yellow);padding-left:24px}
-.pub .t{font-weight:600;font-size:15.5px;margin-bottom:4px}
-.pub .v{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
-
-/* ---------- contact ---------- */
-.col-h{margin:0 0 20px;font-size:13px;font-family:var(--mono);color:var(--sec);
-  letter-spacing:.07em;text-transform:uppercase;font-weight:500}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(198px,100%),1fr));gap:14px;margin-top:28px}
-.cc{
-  background:linear-gradient(168deg,rgba(20,23,29,.9),rgba(11,13,17,.9));
-  border:1px solid var(--line);border-radius:13px;padding:20px;transition:.2s;display:block;
-}
-.cc:hover{border-color:rgba(var(--orange-rgb),.55);text-decoration:none;transform:translateY(-3px);
-  box-shadow:0 18px 40px -22px rgba(var(--orange-rgb),.9)}
-.cc .k{font-family:var(--mono);font-size:11px;color:var(--orange);letter-spacing:.08em;
-  text-transform:uppercase;margin-bottom:7px}
-.cc .v{color:var(--ink);font-weight:600;font-size:14.5px;word-break:break-word}
-
-footer{border-top:1px solid var(--line);padding:32px 0 46px;color:var(--ink-3);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.mono{font-family:var(--mono)}
-
-/* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-
-@media(max-width:860px){
-  .hero{padding:60px 0 54px}
-  section{padding:66px 0}
-  .card{--padx:20px;--padt:22px;padding-bottom:22px}
-  .tl{padding-left:28px}
-  .tl-item::before{left:-28px}
-}
-@media(max-width:720px){
-  nav .wrap{height:56px;gap:10px}
-  .navlinks{gap:2px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
-    margin-right:-24px;padding-right:24px}
-  .navlinks::-webkit-scrollbar{display:none}
-  .navlinks a{font-size:12.5px;padding:6px 9px}
-}
-@media(max-width:520px){ .brand{display:none} }
-@media(prefers-reduced-motion:reduce){
-  .reveal{opacity:1;transform:none;transition:none}
-  .dot{animation:none}
-  html{scroll-behavior:auto}
-  .card:hover,.metric:hover,.skill:hover,.cc:hover,.btn:hover{transform:none}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#F3F4F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' fill='%23000'/%3E%3C/svg%3E">
 </head>
 <body>
-
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <div class="brand">rohit<span>.</span>thakur</div>
-    <div class="navlinks">
-      <a href="#work">Work</a>
-      <a href="#projects">Projects</a>
-      <a href="#stack">Stack</a>
-      <a href="#research">Research</a>
-      <a href="blog/">Blog</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="progress"><i id="bar"></i></div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="eyebrow"><span class="dot"></span>Open to AI engineering lead &amp; manager roles &middot; Seoul, South Korea</div>
-    <h1>Rohit Thakur<br><span class="grad">AI that knows what it doesn't know.</span></h1>
-    <p class="tagline">
-      AI/ML engineering lead, <b>9+ years</b> shipping production systems and
-      leading the teams that build them. I build
-      <b>agentic LLM applications</b> with real evaluation behind them,
-      <b>real-time computer vision</b> tuned to run on edge silicon, and the
-      manufacturing analytics that connect the two. Most of my recent work is
-      about a single question: <b>when should a model be trusted?</b> Today I also
-      ship with <b>AI-augmented teams</b>: I set the direction, the quality gates and
-      the evaluation; engineers and coding agents build.
-    </p>
-    <div class="cta">
-      <a class="btn primary" href="#projects">See the work</a>
-      <a class="btn" href="Rohit_Thakur_Resume.pdf" download>Download résumé</a>
-      <a class="btn" href="https://github.com/trohit920">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a>
-    </div>
-
-    <div class="panel" id="uqpanel">
-      <div class="panel-head">
-        <div class="panel-title">live &middot; token-level uncertainty trace</div>
-        <div class="readouts">
-          <div class="readout">confidence
-            <b id="rConf">0.94</b>
-            <span class="meter"><i id="mConf" style="width:94%;background:var(--aqua)"></i></span>
-          </div>
-          <div class="readout">entropy
-            <b id="rEnt">0.21</b>
-            <span class="meter"><i id="mEnt" style="width:21%;background:var(--orange)"></i></span>
-          </div>
-        </div>
-      </div>
-      <canvas id="uq" aria-label="Animated chart of a language model's per-token entropy, spiking where the model is unsure"></canvas>
-      <div class="panel-foot" id="uqfoot">generating&hellip;</div>
-    </div>
-
-    <div class="metrics">
-      <div class="metric" style="--c:var(--blue);--c-rgb:var(--blue-rgb)"><div class="n">9+</div><div class="l">years in production AI</div></div>
-      <div class="metric" style="--c:var(--aqua);--c-rgb:var(--aqua-rgb)"><div class="n">33%</div><div class="l">lower prediction error</div></div>
-      <div class="metric" style="--c:var(--violet);--c-rgb:var(--violet-rgb)"><div class="n">95.5%</div><div class="l">fault-detection accuracy</div></div>
-      <div class="metric" style="--c:var(--yellow);--c-rgb:var(--yellow-rgb)"><div class="n">99.5%</div><div class="l">mAP@50, robot vision</div></div>
-      <div class="metric" style="--c:var(--orange);--c-rgb:var(--orange-rgb)"><div class="n">20%</div><div class="l">manufacturing efficiency gain</div></div>
-      <div class="metric" style="--c:var(--pink);--c-rgb:var(--pink-rgb)"><div class="n">12.3%</div><div class="l">energy saved, anomaly control</div></div>
-    </div>
+    <a class="site-name" href="/">Rohit Thakur</a>
+    <nav aria-label="Main"><ul class="site-nav">
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul></nav>
   </div>
 </header>
-
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">01 — EXPERIENCE</div>
-      <h2>Career</h2>
-      <p class="sec-sub">Three companies, one throughline: taking models out of notebooks and making them survive contact with production.</p>
-    </div>
-
-    <div class="tl">
-      <div class="tl-item reveal">
-        <p class="tl-role">AI/ML Engineer &middot; <span class="tl-co">eMoldino</span> <span class="now">Now</span></p>
-        <div class="tl-when">APR 2025 — PRESENT &middot; SEOUL, SOUTH KOREA</div>
-        <ul>
-          <li>Built a <b>Production Insight LLM agent</b> (AWS Bedrock Claude, LangGraph, Snowflake) with intent-driven routing and real-time streaming into a React frontend.</li>
-          <li>Designed a <b>Manufacturing MCP Server</b> exposing four analytics tools — ROI, RunRate, Capacity, CT Efficiency — over FastAPI with async job queues and multi-user sessions.</li>
-          <li>Shipped an <b>LLM evaluation suite</b>: 210+ tests across four modules using LLM-as-Judge and DeepEval (faithfulness, hallucination, answer relevancy) over six scored criteria, tracked in Snowflake.</li>
-          <li>Built cycle-time deviation detection with adaptive windows and Mann-Whitney U / Chi-square testing, plus a capacity-risk dashboard using Physics-of-Loss methodology and OLS forecasting.</li>
-          <li>Deployed a scrap-rate prediction pipeline that cut test MAE by <b>33%</b>, from 16.3% to 10.9%.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">LangGraph</span><span class="tag">AWS Bedrock</span><span class="tag">Snowflake</span>
-          <span class="tag">MCP</span><span class="tag">FastAPI</span><span class="tag">DeepEval</span><span class="tag">Langfuse</span>
-        </div>
-      </div>
-
-      <div class="tl-item past reveal">
-        <p class="tl-role">AI Engineering Manager &middot; <span class="tl-co">OpenSysNet</span></p>
-        <div class="tl-when">MAY 2022 — APR 2025 &middot; PANGYO, SOUTH KOREA</div>
-        <ul>
-          <li>Ran AI delivery under <b>SAFe</b>, improving sprint velocity and release consistency across the team.</li>
-          <li>Built real-time <b>railway pantograph monitoring</b> with YOLOv8 and edge processing at <b>95.5%</b> fault-detection accuracy — awarded an Innovation Award.</li>
-          <li>Designed a sorting-robot vision pipeline at <b>99.5% mAP@50</b>, raising manufacturing efficiency by <b>20%</b>.</li>
-          <li>Built LSTM and gradient-boosting models for fan-speed control and energy-anomaly detection, saving <b>12.3%</b> in energy.</li>
-          <li>Delivered CV applications for golf-swing analysis, face/fire/hand detection, and OCR from drone video.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">YOLOv8</span><span class="tag">Edge AI</span><span class="tag">LSTM</span>
-          <span class="tag">SAFe</span><span class="tag">TensorRT</span><span class="tag">Team leadership</span>
-        </div>
-      </div>
-
-      <div class="tl-item past reveal">
-        <p class="tl-role">AI Research &amp; Development Engineer &middot; <span class="tl-co">Pittasoft</span></p>
-        <div class="tl-when">SEP 2017 — APR 2022 &middot; SEOUL, SOUTH KOREA</div>
-        <ul>
-          <li>Led <b>ADAS</b> development for dashcam products: forward vehicle detection, traffic-light recognition, and Forward Vehicle Start Alarm.</li>
-          <li>Built a <b>Driver Monitoring System</b>, training YOLO models to detect distraction and drowsiness.</li>
-          <li>Applied a VGG-based <b>U-Net</b> to medical image segmentation with optimized real-time inference.</li>
-          <li>Built end-to-end video pipelines (OpenCV, FFmpeg) for streaming, enhancement, and feature matching.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">OpenCV</span><span class="tag">ADAS</span><span class="tag">DMS</span>
-          <span class="tag">U-Net</span><span class="tag">TensorFlow</span><span class="tag">FFmpeg</span>
-        </div>
-      </div>
-    </div>
+<main id="main">
+<div class="wrap">
+  <div class="hero">
+    <h1>Rohit Thakur</h1>
+    <p class="lead">AI that knows what it doesn't know: agentic LLM systems and edge vision, with the evidence behind every claim.</p>
+    <p class="hero-meta">AI/ML engineering lead in Seoul, South Korea, with <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">9+</span> years shipping production AI and leading the teams that build it. I set the direction, the quality gates and the evaluation; engineers and coding agents build. Open to AI engineering lead and manager roles. <a href="/Rohit_Thakur_Resume.pdf" download>Resume (PDF)</a>, <a href="https://github.com/trohit920">GitHub</a>, <a href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a>.</p>
   </div>
+
+  <figure class="frame reel" id="reel">
+    <video id="reelLoop" autoplay muted loop playsinline preload="metadata" poster="/media/loop-poster.jpg" width="1280" height="720"
+           aria-label="A 28-second silent loop of eight projects running: agentic RAG refusing a prompt injection, an LLM uncertainty chart, POI rankings with explanations, the StreamRec API, Kursi Kushti gameplay, DawaSaathi's generic-medicine match, CabinSense driver monitoring and the pantograph design diagram.">
+      <source src="/media/loop.webm" type="video/webm">
+      <source src="/media/loop.mp4" type="video/mp4">
+    </video>
+    <figcaption>Eight projects re-run from scratch and recorded; partial runs and synthetic data are labelled on screen. <a href="/media/highlight-reel-720p.mp4">Watch the full reel</a>.</figcaption>
+  </figure>
+
+  <div class="legend" role="note" aria-label="Evidence markers">
+  <p class="legend-title">Every number carries a marker.</p>
+  <p><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span>Reproduced in a recorded run</p>
+  <p><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span>Reported in the repository or my own logs, not re-run here</p>
+  <p><span class="mk mk-des" role="img" aria-label="Design only, not implemented"></span>Design only, not implemented</p>
+</div>
+</div>
+
+<section id="work" aria-labelledby="work-h">
+<div class="wrap">
+<h2 id="work-h">Work</h2>
+<p class="section-intro">Three companies, one throughline: taking models out of notebooks and making them survive contact with production.</p>
+<article class="row">
+<h3>AI/ML Engineer, eMoldino</h3>
+<p class="when">April 2025 to present, Seoul, South Korea</p>
+<ul class="claims">
+<li><div>Built a <b>Production Insight LLM agent</b> (AWS Bedrock Claude, LangGraph, Snowflake) with intent-driven routing and real-time streaming into a React frontend.</div></li>
+<li><div>Designed a <b>Manufacturing MCP Server</b> exposing four analytics tools (ROI, RunRate, Capacity, CT Efficiency) over FastAPI with async job queues and multi-user sessions.</div></li>
+<li><div>Shipped an <b>LLM evaluation suite</b>: <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">210+</span> tests across four modules using LLM-as-Judge and DeepEval (faithfulness, hallucination, answer relevancy) over six scored criteria, tracked in Snowflake.</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+<li><div>Built cycle-time deviation detection with adaptive windows and Mann-Whitney U / Chi-square testing, plus a capacity-risk dashboard using Physics-of-Loss methodology and OLS forecasting.</div></li>
+<li><div>Deployed a scrap-rate prediction pipeline that cut test MAE by <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">33%</span>, from <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">16.3%</span> to <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">10.9%</span>.</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+</ul>
+<p>LangGraph, AWS Bedrock, Snowflake, MCP, FastAPI, DeepEval, Langfuse.</p>
+</article>
+<article class="row">
+<h3>AI Engineering Manager, OpenSysNet</h3>
+<p class="when">May 2022 to April 2025, Pangyo, South Korea</p>
+<ul class="claims">
+<li><div>Ran AI delivery under <b>SAFe</b>, improving sprint velocity and release consistency across the team.</div></li>
+<li><div>Built real-time <b>railway pantograph monitoring</b> with YOLOv8 and edge processing at <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">95.5%</span> fault-detection accuracy, awarded an Innovation Award.</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+<li><div>Designed a sorting-robot vision pipeline at <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">99.5%</span> mAP@50, raising manufacturing efficiency by <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">20%</span>.</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+<li><div>Built LSTM and gradient-boosting models for fan-speed control and energy-anomaly detection, saving <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">12.3%</span> in energy.</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+<li><div>Delivered CV applications for golf-swing analysis, face/fire/hand detection, and OCR from drone video.</div></li>
+</ul>
+<p>YOLOv8, edge AI, LSTM, SAFe, TensorRT, team leadership.</p>
+</article>
+<article class="row">
+<h3>AI Research and Development Engineer, Pittasoft</h3>
+<p class="when">September 2017 to April 2022, Seoul, South Korea</p>
+<ul class="claims">
+<li><div>Led <b>ADAS</b> development for dashcam products: forward vehicle detection, traffic-light recognition, and Forward Vehicle Start Alarm.</div></li>
+<li><div>Built a <b>Driver Monitoring System</b>, training YOLO models to detect distraction and drowsiness.</div></li>
+<li><div>Applied a VGG-based <b>U-Net</b> to medical image segmentation with optimized real-time inference.</div></li>
+<li><div>Built end-to-end video pipelines (OpenCV, FFmpeg) for streaming, enhancement, and feature matching.</div></li>
+</ul>
+<p>OpenCV, ADAS, DMS, U-Net, TensorFlow, FFmpeg.</p>
+</article>
+</div>
 </section>
 
-<section id="projects">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">02 — PROJECTS</div>
-      <h2>Selected work</h2>
-      <p class="sec-sub">Independent builds, each one taken far enough to produce measurements rather than a demo.</p>
-    </div>
-
-    <figure class="reel reveal" id="reel">
-      <video id="reelLoop" autoplay muted loop playsinline preload="metadata" poster="media/loop-poster.jpg"
-             aria-label="A 28-second silent loop of eight projects running: agentic RAG refusing a prompt injection, an LLM uncertainty chart, POI rankings with explanations, the StreamRec API, Kursi Kushti gameplay, DawaSaathi's generic-medicine match, CabinSense driver monitoring and the pantograph design diagram.">
-        <source src="media/loop.webm" type="video/webm">
-        <source src="media/loop.mp4" type="video/mp4">
-      </video>
-      <figcaption>Eight projects re-run from scratch and recorded; partial runs and synthetic data are labelled on screen. <a href="media/highlight-reel-720p.mp4">Watch the full 5-minute reel →</a></figcaption>
-    </figure>
-
-    <div class="grid g2">
-      <article class="card reveal" style="--c:var(--blue);--c-rgb:var(--blue-rgb)">
-        <span class="accent-l"></span>
-        <h3>Uncertainty Quantification for LLMs</h3>
-        <div class="meta">PYTORCH &middot; HUGGING FACE &middot; OPEN SOURCE</div>
-        <p>Token- and sentence-level uncertainty for a local Qwen2.5-1.5B: predictive entropy, perplexity, max-softmax, and semantic entropy via NLI meaning-clustering — benchmarked on factual QA and math.</p>
-        <div class="kpis">
-          <div class="kpi"><b>0.945</b><span>AUROC from one free forward pass</span></div>
-          <div class="kpi"><b>0.900</b><span>AUROC from 10-sample semantic entropy</span></div>
-          <div class="kpi"><b>44%</b><span>of the generations for the full voting gain on maths</span></div>
-        </div>
-        <ul>
-          <li>Error-detection AUROC, ECE with reliability diagrams, risk-coverage curves, bootstrap CIs — all hand-implemented and unit-tested.</li>
-          <li>The <b>free signal matched the expensive one</b>, and I dug into why rather than shrugging: question-conditioned NLI merged distinct answers in 87 of 200 questions, including ones that genuinely differ (Michigan and Ohio State as one &ldquo;meaning&rdquo;), most often on &ldquo;who&rdquo; questions.</li>
-          <li>An uncertainty-gated cascade, gated on the free signal and fitted on dev, samples only where the model is unsure: 38% of maths problems, matching always-sample accuracy on the 50-problem test split.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Semantic entropy</span><span class="tag">Calibration</span>
-          <span class="tag">AUROC</span><span class="tag">NLI</span><span class="tag">Qwen2.5</span>
-        </div>
-        <p class="src"><a href="https://github.com/trohit920/llm-uncertainty-quantification">View source →</a> &nbsp;&middot;&nbsp; <a href="blog/llm-uncertainty-free-signal/">Read the write-up →</a></p>
-      </article>
-
-      <article class="card reveal" style="--c:var(--aqua);--c-rgb:var(--aqua-rgb)">
-        <span class="accent-l"></span>
-        <figure class="shot">
-          <img src="img/cabinsense.webp" width="1400" height="745" loading="lazy" decoding="async"
-               alt="A frame of in-cabin dashcam footage with the CabinSense overlay drawn on it: a green STATUS: ATTENTIVE panel listing gaze zone, head pose, gaze angles, EAR and PERCLOS, drowsiness probability and the phone, smoking, drink, seatbelt and occupant flags, with a face box, 98 facial landmarks and head-pose axes on the driver.">
-          <figcaption>every value in the overlay is read out of the live pipeline, not annotated by hand &nbsp;·&nbsp; public dashcam footage</figcaption>
-        </figure>
-        <h3>CabinSense — In-Cabin Driver &amp; Occupant Monitoring</h3>
-        <div class="meta">ONNX RUNTIME &middot; MOBILENETV3 &middot; EDGE / SoC</div>
-        <p>Real-time DMS/OMS inferring eleven signals — drowsiness, distraction, gaze zone, yawning, phone use, drinking, smoking, seatbelt, glasses, cap, and occupant count — from a single camera feed.</p>
-        <div class="kpis">
-          <div class="kpi"><b>11</b><span>signals from one camera feed</span></div>
-          <div class="kpi"><b>7.4 ms</b><span>face detector plus both classifiers, fp32 on CPU</span></div>
-          <div class="kpi"><b>6–11×</b><span>slower under dynamic INT8, not faster</span></div>
-        </div>
-        <ul>
-          <li>Fuses ONNX face detection, 98-point landmarks, 6DRepNet head pose, L2CS gaze, EAR/MAR/PERCLOS geometry, and localized YOLO detectors into one temporally-smoothed state.</li>
-          <li>A phone head scored <b>p90 ≈ 0.99 on a clip containing no phone</b>; rereading the code showed it had likely never seen a phone label. Object-like classes moved to localized detectors, keeping classifiers only for genuine face attributes and geometry for yawn.</li>
-          <li>Dynamic INT8 turned out to be a <b>size win and a speed loss</b>: 3.6× smaller, but the per-call quantization overhead likely swamps a MobileNetV3's tiny convolutions. So fp32 ships where compute is the constraint and INT8 only where flash and RAM are, with the benchmark script in the repo instead of a claim.</li>
-          <li>Driver-ROI scheduling runs detectors on ~half the pixels, with periodic full-frame sweeps to recount occupants; one consolidated YOLOv8n covers three classes in a single inference to keep the SoC budget flat.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Object detection</span><span class="tag">INT8</span>
-          <span class="tag">Head pose &amp; gaze</span><span class="tag">Multi-task learning</span><span class="tag">PERCLOS</span>
-        </div>
-        <p class="src"><a href="https://github.com/trohit920/cabinsense">View source →</a> &nbsp;&middot;&nbsp; <a href="blog/int8-slower-edge-dms/">Read the write-up →</a></p>
-      </article>
-
-      <article class="card reveal" style="--c:var(--violet);--c-rgb:var(--violet-rgb)">
-        <span class="accent-l"></span>
-        <figure class="shot">
-          <img src="img/rag.webp" width="1400" height="575" loading="lazy" decoding="async"
-               alt="Four bar charts comparing two local generator models with retrieval and guardrails held fixed: answer quality (token-F1) 0.42 for Qwen2.5-1.5B against 0.34 for Phi-3-mini, abstention accuracy 0.94 against 1.00, median latency 1.91 s against 3.20 s, and peak VRAM 3.35 GB against 2.94 GB.">
-          <figcaption>same retrieval, same guardrails, only the generator swapped &nbsp;·&nbsp; both scored faithfulness 1.00</figcaption>
-        </figure>
-        <h3>Agentic RAG with Guardrails</h3>
-        <div class="meta">LANGGRAPH &middot; FASTAPI &middot; FULLY LOCAL</div>
-        <p>A local agentic RAG assistant over enterprise documents where refusing is a first-class outcome — and a harness that measures whether it refuses correctly.</p>
-        <div class="kpis">
-          <div class="kpi"><b>1.00</b><span>faithfulness — every answer grounded in retrieved text</span></div>
-          <div class="kpi"><b>15/16</b><span>correct answer-or-refuse decisions</span></div>
-          <div class="kpi"><b>0</b><span>access-control retrieval leaks</span></div>
-        </div>
-        <ul>
-          <li>Clearance is enforced <b>at retrieval, before ranking, not in the prompt</b>, so protected text never enters the model's context at all. That is the difference between a policy and a guardrail.</li>
-          <li>Zero leaks is not the whole story: denied the right document, the model answered 2 of 3 confidential-only questions <b>from the wrong one, with a citation</b>. Groundedness checks support, not relevance.</li>
-          <li>Pure NLI over-abstained on valid paraphrases; an embedding-cosine rescue fixed it with faithfulness held at 1.00. <b>NLI catches contradictions, cosine rescues restatements.</b> Sentence-level premises moved entailment on a grounded pair from 0.0003 to 0.988.</li>
-          <li>Hybrid retrieval (dense + BM25 via RRF), prompt-injection defense, and document-level access control.</li>
-          <li>Judge-free retrieval and answer-quality harness — hit@k, MRR, nDCG, NLI faithfulness — plus a two-model accuracy/latency/cost comparison.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Hybrid retrieval</span><span class="tag">Guardrails</span>
-          <span class="tag">nDCG</span><span class="tag">Prompt injection</span><span class="tag">BM25</span>
-        </div>
-        <p class="src"><a href="https://github.com/trohit920/agentic-rag-guardrails">View source →</a> &nbsp;&middot;&nbsp; <a href="blog/rag-access-control-wrong-answers/">Read the write-up →</a></p>
-      </article>
-
-      <article class="card reveal" style="--c:var(--yellow);--c-rgb:var(--yellow-rgb)">
-        <span class="accent-l"></span>
-        <figure class="shot">
-          <img src="img/streamrec.webp" width="1400" height="507" loading="lazy" decoding="async"
-               alt="Grouped bar chart of four pipeline stages across three metrics. NDCG@10: popularity 0.018, SASRec-lite 0.029, two-tower 0.042, two-stage 0.046. Recall@10: 0.037, 0.058, 0.085, 0.087. Coverage@20: 0.08, 0.10, 0.74, 0.57.">
-          <figcaption>every stage scored on the same held-out item, ranking the full catalogue for all 6,040 users</figcaption>
-        </figure>
-        <h3>StreamRec — Two-Stage Recommender &amp; Hybrid Search</h3>
-        <div class="meta">PYTORCH &middot; LIGHTGBM &middot; FASTAPI &middot; FULLY LOCAL</div>
-        <p>The streaming content-discovery stack end to end on MovieLens-1M — candidate generation, learning-to-rank, bandit re-ranking, cold start, and search — built to find out which stage the wins actually come from.</p>
-        <div class="kpis">
-          <div class="kpi"><b>2.3×</b><span>NDCG@10 over the popularity baseline</span></div>
-          <div class="kpi"><b>+12%</b><span>more NDCG@10 from the second stage</span></div>
-          <div class="kpi"><b>67×</b><span>the median latency that stage costs</span></div>
-        </div>
-        <ul>
-          <li><b>Retrieval does the heavy lifting</b>, and it also widens the catalogue: coverage@20 goes 0.08 → 0.74 of all titles. A logQ correction on the in-batch negatives counters their bias against popular items.</li>
-          <li>The second stage (a sequence retriever, feature building and a LambdaMART ranker) adds 12% for <b>7.3 ms</b>: retrieval alone answers in 0.11 ms p50, the full two-stage request in 7.4 ms. That trade is the actual engineering decision: worth paying on a homepage row, not on a latency-critical surface.</li>
-          <li>The ranker's top feature by gain, how many retrievers surfaced an item, <b>appears to be partly an artifact</b>: training pools inserted the answer whenever retrieval missed it, which gives the answer a recognisable fingerprint. The same planted pools make the offline bandit replay uninformative, so LinUCB is not claimed as a win.</li>
-          <li>Cold start via bge content embeddings (a brand-new title is retrievable with zero interactions), hybrid dense + BM25 search fused by RRF (28 ms p50), MMR diversity (intra-list similarity 0.45 → 0.41), PSI drift monitoring, and FastAPI serving — with Spark/Airflow/Kubernetes scale-out documented rather than stubbed.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Two-tower retrieval</span><span class="tag">LambdaMART</span>
-          <span class="tag">Contextual bandits</span><span class="tag">NDCG</span><span class="tag">Hybrid search</span>
-        </div>
-        <p class="src"><a href="https://github.com/trohit920/streamrec">View source →</a> &nbsp;&middot;&nbsp; <a href="blog/recommender-wins-retrieval/">Read the write-up →</a></p>
-      </article>
-
-      <article class="card reveal" style="--c:var(--orange);--c-rgb:var(--orange-rgb)">
-        <span class="accent-l"></span>
-        <h3>Railway Pantograph Monitoring</h3>
-        <div class="meta">YOLOV8 &middot; EDGE INFERENCE &middot; INNOVATION AWARD</div>
-        <p>Real-time monitoring of train pantographs, catching arcing and contact-point misalignment before they become failures.</p>
-        <div class="kpis">
-          <div class="kpi"><b>99.5%</b><span>mAP@50, pantograph and ROI detection</span></div>
-          <div class="kpi"><b>Real-time</b><span>on constrained edge hardware</span></div>
-          <div class="kpi"><b>Award</b><span>Innovation Award, OpenSysNet</span></div>
-        </div>
-        <ul>
-          <li>YOLOv8 detection of the pantograph and its ROI, with <b>custom arcing-detection and contact-point tracking</b> built on top of the detector.</li>
-          <li>Transfer learning plus edge optimization to hold real-time throughput on constrained trackside hardware.</li>
-          <li>Improved railway safety through early fault detection and cut maintenance cost via proactive identification.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">YOLOv8</span><span class="tag">Real-time</span>
-          <span class="tag">Transfer learning</span><span class="tag">Anomaly detection</span>
-        </div>
-      </article>
-
-      <article class="card reveal" style="--c:var(--violet);--c-rgb:var(--violet-rgb)">
-        <span class="accent-l"></span>
-        <h3>Kursi Kushti — Live 3D Browser Game, Led as an AI-Augmented Build</h3>
-        <div class="meta">THREE.JS &middot; SF3D IMAGE-TO-3D &middot; CLOUDFLARE PAGES &middot; LIVE</div>
-        <p>A free satirical fighting game about Indian politics that runs in the browser, taken from idea to live product with automatic deploys and English and Hindi trailers generated from real gameplay.</p>
-        <div class="kpis">
-          <div class="kpi"><b>12</b><span>3D fighters generated from commissioned caricatures on a 6 GB GPU</span></div>
-          <div class="kpi"><b>~3,850</b><span>tests, 1,778 on the deterministic 60 Hz simulation core</span></div>
-          <div class="kpi"><b>~1.2 MB</b><span>of code and assets; 150-260 KB per fighter</span></div>
-        </div>
-        <ul>
-          <li><b>Model selection under hard constraints:</b> Hunyuan3D's licence excludes South Korea and TRELLIS needs 16+ GB with a non-commercial rasteriser, so SF3D was chosen and tested head to head against SPAR3D.</li>
-          <li>A <b>one-variable experiment</b> found that white-background inputs turn flat cut-outs into round 3D bodies; 9 of 12 fighters were rebuilt that way without touching the model or the art.</li>
-          <li>"Floating fighters" were traced by <b>measuring skinned meshes per pose</b>: a floor clearance meant for knocked-down bodies was applied while standing. Fixed with a tilt-scaled clearance and tests; 11 of 12 now sit within the floor band.</li>
-          <li><b>Led delivery with AI coding agents</b> the way I run a team: written briefs, acceptance gates, independent review, and nothing shipped without passing tests and verified screenshots.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Image-to-3D</span><span class="tag">Auto-skinning</span>
-          <span class="tag">Deterministic simulation</span><span class="tag">CI/CD</span><span class="tag">AI-augmented delivery</span>
-        </div>
-        <p class="src"><a href="https://kursikushti.pages.dev">Play it live →</a> &nbsp;&middot;&nbsp; <a href="blog/leading-ai-augmented-build/">Read the write-up →</a></p>
-      </article>
-    </div>
-  </div>
+<section id="projects" aria-labelledby="projects-h">
+<div class="wrap">
+<h2 id="projects-h">Projects</h2>
+<p class="section-intro">Independent builds, each taken far enough to produce measurements rather than a demo. Numbers marked as re-run were produced again while recording the reel above.</p>
+<article class="row" id="uq">
+<h3><a href="/blog/llm-uncertainty-free-signal/">Uncertainty Quantification for LLMs</a></h3>
+<p>Token- and sentence-level uncertainty for a local Qwen2.5-1.5B: predictive entropy, perplexity, max-softmax, and semantic entropy via NLI meaning-clustering, benchmarked on factual QA and math. Error-detection AUROC, ECE with reliability diagrams, risk-coverage curves and bootstrap CIs are all hand-implemented and unit-tested.</p>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.945</span> AUROC from one free forward pass</div><p class="ev">Repo README and write-up, not re-run here. NQ-Open, default run of 200 questions.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.900</span> AUROC from 10-sample semantic entropy</div><p class="ev">Repo README and write-up, not re-run here. Same run.</p></li>
+<li><div class="big"><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.90</span> AUROC for semantic entropy in a reduced re-run, test n=30, interval 0.77 to 1.00</div><p class="ev">Recorded run, 2026-12-11. NQ-Open, first 60 questions, 5 samples, Qwen2.5-1.5B-Instruct.</p></li>
+<li><div class="big"><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.06</span> ECE for sequence log-probability, calibration fit on dev</div><p class="ev">Recorded run, 2026-12-11. Same reduced run.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">44%</span> of the generations are enough for the full voting gain on maths</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div>The <b>free signal matched the expensive one</b>, and I dug into why rather than shrugging: question-conditioned NLI merged distinct answers in <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">87</span> of <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">200</span> questions, including ones that genuinely differ (Michigan and Ohio State as one &ldquo;meaning&rdquo;), most often on &ldquo;who&rdquo; questions.</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div>An uncertainty-gated cascade, gated on the free signal and fitted on dev, samples only where the model is unsure: <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">38%</span> of maths problems, matching always-sample accuracy on the <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">50</span>-problem test split.</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+</ul>
+<p class="links"><a href="https://github.com/trohit920/llm-uncertainty-quantification">Code</a> <a href="/blog/llm-uncertainty-free-signal/">Write up</a></p>
+</article>
+<article class="row" id="rag">
+<h3><a href="/blog/rag-access-control-wrong-answers/">Agentic RAG with Guardrails</a></h3>
+<p>A local agentic RAG assistant over enterprise documents where refusing is a first-class outcome, and a harness that measures whether it refuses correctly. Hybrid retrieval (dense + BM25 via RRF), prompt-injection defense, document-level access control, and a judge-free retrieval and answer-quality harness (hit@k, MRR, nDCG, NLI faithfulness) with a two-model accuracy, latency and cost comparison.</p>
+<figure class="frame">
+<img src="img/rag.webp" width="1400" height="575" loading="lazy" decoding="async"
+alt="Four bar charts comparing two local generator models with retrieval and guardrails held fixed: answer quality (token-F1) 0.42 for Qwen2.5-1.5B against 0.34 for Phi-3-mini, abstention accuracy 0.94 against 1.00, median latency 1.91 s against 3.20 s, and peak VRAM 3.35 GB against 2.94 GB.">
+<figcaption>Same retrieval, same guardrails, only the generator swapped. Both scored faithfulness 1.00. Chart from the repository; not re-run.</figcaption>
+</figure>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">48</span> tests passing, plus a 6-case guardrail demo and 5 live API requests</div><p class="ev">Recorded run, 2026-12-11. Corpus and demo cases are synthetic, so no quality metric was shown.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">1.00</span> faithfulness: every answer grounded in retrieved text</div><p class="ev">Repo README and write-up, not re-run here. Synthetic corpus of 10 documents.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">15/16</span> correct answer-or-refuse decisions</div><p class="ev">Repo README and write-up, not re-run here. Synthetic gold set of 16 questions.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0</span> access-control retrieval leaks</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div>Clearance is enforced <b>at retrieval, before ranking, not in the prompt</b>, so protected text never enters the model's context at all. That is the difference between a policy and a guardrail.</div></li>
+<li><div>Zero leaks is not the whole story: denied the right document, the model answered <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">2</span> of <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">3</span> confidential-only questions <b>from the wrong one, with a citation</b>. Groundedness checks support, not relevance.</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div>Pure NLI over-abstained on valid paraphrases; an embedding-cosine rescue fixed it with faithfulness held at 1.00. <b>NLI catches contradictions, cosine rescues restatements.</b> Sentence-level premises fixed entailment on a grounded pair that whole-passage premises scored as unsupported.</div></li>
+</ul>
+<p class="links"><a href="https://github.com/trohit920/agentic-rag-guardrails">Code</a> <a href="/blog/rag-access-control-wrong-answers/">Write up</a></p>
+</article>
+<article class="row" id="cabinsense">
+<h3><a href="/blog/int8-slower-edge-dms/">CabinSense: in-cabin driver and occupant monitoring</a></h3>
+<p>Real-time DMS/OMS inferring eleven signals (drowsiness, distraction, gaze zone, yawning, phone use, drinking, smoking, seatbelt, glasses, cap, and occupant count) from a single camera feed. It fuses ONNX face detection, 98-point landmarks, 6DRepNet head pose, L2CS gaze, EAR/MAR/PERCLOS geometry, and localized YOLO detectors into one temporally-smoothed state.</p>
+<figure class="frame">
+<img src="img/cabinsense.webp" width="1400" height="745" loading="lazy" decoding="async"
+alt="A frame of in-cabin dashcam footage with the CabinSense overlay drawn on it: a green STATUS: ATTENTIVE panel listing gaze zone, head pose, gaze angles, EAR and PERCLOS, drowsiness probability and the phone, smoking, drink, seatbelt and occupant flags, with a face box, 98 facial landmarks and head-pose axes on the driver.">
+<figcaption>Every value in the overlay is read out of the live pipeline, not annotated by hand. Public dashcam footage.</figcaption>
+</figure>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">11</span> signals from one camera feed</div><p class="ev">Repo README.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">7.4 ms</span> for the face detector plus both classifiers, fp32 on CPU</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">3.6x</span> smaller and <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">6 to 11x</span> slower under dynamic INT8, not faster</div><p class="ev">Benchmark in the write-up, one run on one unrecorded CPU.</p></li>
+<li><div class="big"><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">1.9 to 40.3 ms</span> and <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">1.7 to 20.3 ms</span> median per call, fp32 to INT8; size <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">6.1 to 1.7 MB</span></div><p class="ev">Recorded run, 2026-12-11. Same benchmark script, a different CPU: the slowdown reproduced, with larger ratios.</p></li>
+<li><div>A phone head scored <b>p90 ~ <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.99</span> on a clip containing no phone</b>; rereading the code showed it had likely never seen a phone label. Object-like classes moved to localized detectors, keeping classifiers only for genuine face attributes and geometry for yawn.</div><p class="ev">Write-up. One clip, no saved log: an observation, not a false-positive rate.</p></li>
+<li><div>Dynamic INT8 turned out to be a <b>size win and a speed loss</b>: the per-call quantization overhead likely swamps a MobileNetV3's tiny convolutions. So fp32 ships where compute is the constraint and INT8 only where flash and RAM are, with the benchmark script in the repo instead of a claim.</div></li>
+<li><div>Driver-ROI scheduling runs detectors on a fraction of the pixels, with periodic full-frame sweeps to recount occupants; one consolidated YOLOv8n covers three classes in a single inference to keep the SoC budget flat.</div></li>
+</ul>
+<p class="links"><a href="https://github.com/trohit920/cabinsense">Code</a> <a href="/blog/int8-slower-edge-dms/">Write up</a></p>
+</article>
+<article class="row" id="streamrec">
+<h3><a href="/blog/recommender-wins-retrieval/">StreamRec: two-stage recommender and hybrid search</a></h3>
+<p>The streaming content-discovery stack end to end on MovieLens-1M (candidate generation, learning-to-rank, bandit re-ranking, cold start, and search), built to find out which stage the wins actually come from. Cold start uses bge content embeddings, so a brand-new title is retrievable with zero interactions; Spark/Airflow/Kubernetes scale-out is documented rather than stubbed.</p>
+<figure class="frame">
+<img src="img/streamrec.webp" width="1400" height="507" loading="lazy" decoding="async"
+alt="Grouped bar chart of four pipeline stages across three metrics. NDCG@10: popularity 0.018, SASRec-lite 0.029, two-tower 0.042, two-stage 0.046. Recall@10: 0.037, 0.058, 0.085, 0.087. Coverage@20: 0.08, 0.10, 0.74, 0.57.">
+<figcaption>Every stage scored on the same held-out item, ranking the full catalogue for all 6,040 users. Chart from the repository; not re-run.</figcaption>
+</figure>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">2.3x</span> NDCG@10 over the popularity baseline</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">+12%</span> more NDCG@10 from the second stage, at <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">67x</span> the median latency</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div class="big"><span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.082</span> Recall@10 and <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.041</span> NDCG@10 for the two-tower alone, re-trained 2 epochs; popularity baseline <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.037</span> and <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.018</span></div><p class="ev">Recorded run, 2026-12-11. MovieLens-1M, 6,040 test users.</p></li>
+<li><div><b>Retrieval does the heavy lifting</b>, and it also widens the catalogue: coverage@20 goes <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.08</span> to <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.74</span> of all titles. A logQ correction on the in-batch negatives counters their bias against popular items.</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+<li><div>The second stage (a sequence retriever, feature building and a LambdaMART ranker) adds 12% for <b><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">7.3 ms</span></b>: retrieval alone answers in <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.11 ms</span> p50, the full two-stage request in <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">7.4 ms</span>. That trade is the actual engineering decision: worth paying on a homepage row, not on a latency-critical surface.</div><p class="ev">Repo README latency table; 7.3 ms is the difference of the two p50 values.</p></li>
+<li><div>Re-run latency on this machine: retrieval <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">0.21 ms</span> p50, hybrid search <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">96 ms</span> p50, two-stage <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">26 ms</span> p50. Different hardware from the README figures above.</div><p class="ev">Recorded run, 2026-12-11. CPU, partial run: two-tower retrained, SASRec and ranker from an earlier run.</p></li>
+<li><div>The ranker's top feature by gain, how many retrievers surfaced an item, <b>appears to be partly an artifact</b>: training pools inserted the answer whenever retrieval missed it. The same planted pools make the offline bandit replay uninformative, so LinUCB is not claimed as a win.</div></li>
+<li><div>Hybrid dense + BM25 search fused by RRF (<span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">28 ms</span> p50), MMR diversity (intra-list similarity <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.45</span> to <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">0.41</span>), PSI drift monitoring, and FastAPI serving.</div><p class="ev">Repo README and write-up, not re-run here.</p></li>
+</ul>
+<p class="links"><a href="https://github.com/trohit920/streamrec">Code</a> <a href="/blog/recommender-wins-retrieval/">Write up</a></p>
+</article>
+<article class="row" id="poi">
+<h3>POI Intelligence and Ranking</h3>
+<p>Personalized, context-aware ranking of places to visit: candidate generation with a long-tail quota, a LightGBM LambdaMART ranker, budget, mobility and opening-hours constraints, and a plain-language reason for every pick. Fully local on CPU; evaluated against popularity and dot-product baselines with paired-bootstrap CIs on its own synthetic data, so no quality numbers are shown here.</p>
+<p class="links">Code: private repository.</p>
+</article>
+<article class="row" id="dawasaathi">
+<h3><a href="https://github.com/trohit920/dawasaathi">DawaSaathi</a></h3>
+<p>A PWA that turns a photo of a medicine strip into the exact Jan Aushadhi generic, with the per-unit price saving and a slip for the pharmacist, built on the official public product list. When no safe match exists it says so rather than guessing. The demo strips are synthetic, so no accuracy number is claimed.</p>
+<p class="links"><a href="https://github.com/trohit920/dawasaathi">Code</a></p>
+</article>
+<article class="row" id="kursi">
+<h3><a href="/blog/leading-ai-augmented-build/">Kursi Kushti: a live 3D browser game, led as an AI-augmented build</a></h3>
+<p>A free satirical fighting game about Indian politics that runs in the browser, taken from idea to live product with automatic deploys and English and Hindi trailers generated from real gameplay. Built with Three.js and SF3D image-to-3D, hosted on Cloudflare Pages.</p>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">12</span> 3D fighters generated from commissioned caricatures on a 6 GB GPU</div><p class="ev">Repo README and write-up.</p></li>
+<li><div class="big">About <span class="mk mk-run" role="img" aria-label="Reproduced in a recorded run"></span><span class="n">3,850</span> tests, <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">1,778</span> of them on the deterministic 60 Hz simulation core</div><p class="ev">Recorded run, 2026-12-11: 138 files, 3,852 tests passed in Vitest. The 1,778 core-test count is from the write-up.</p></li>
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">150 to 260 KB</span> per fighter, 3D model plus skinning</div><p class="ev">Engineering write-up in the repository.</p></li>
+<li><div><b>Model selection under hard constraints:</b> Hunyuan3D's licence excludes South Korea and TRELLIS needs 16+ GB with a non-commercial rasteriser, so SF3D was chosen and tested head to head against SPAR3D.</div></li>
+<li><div>A <b>one-variable experiment</b> found that white-background inputs turn flat cut-outs into round 3D bodies; <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">9</span> of <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">12</span> fighters were rebuilt that way without touching the model or the art.</div><p class="ev">Write-up.</p></li>
+<li><div>&ldquo;Floating fighters&rdquo; were traced by <b>measuring skinned meshes per pose</b>: a floor clearance meant for knocked-down bodies was applied while standing. Fixed with a tilt-scaled clearance and tests; <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">11</span> of <span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">12</span> now sit within the floor band.</div><p class="ev">Write-up.</p></li>
+<li><div><b>Led delivery with AI coding agents</b> the way I run a team: written briefs, acceptance gates, independent review, and nothing shipped without passing tests and verified screenshots.</div></li>
+</ul>
+<p class="links"><a href="https://kursikushti.pages.dev">Live</a> <a href="/blog/leading-ai-augmented-build/">Write up</a></p>
+</article>
+<article class="row" id="pantograph">
+<h3>Railway Pantograph Monitoring</h3>
+<p>Real-time monitoring of train pantographs, catching arcing and contact-point misalignment before they become failures. YOLOv8 detection of the pantograph and its ROI, with custom arcing-detection and contact-point tracking built on top, and transfer learning plus edge optimization to hold real-time throughput on constrained trackside hardware. Delivered at OpenSysNet, where it won an Innovation Award; that code is private.</p>
+<ul class="claims">
+<li><div class="big"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span><span class="n">99.5%</span> mAP@50, pantograph and ROI detection</div><p class="ev">Profile README, numbers list. Employer work, private, not re-run here.</p></li>
+<li><div class="big">Contact-point design note, coarse-to-fine YOLO with Hough-line wire geometry and KCF tracking: <span class="mk mk-des" role="img" aria-label="Design only, not implemented"></span><span class="n">design only</span>, in the public repository</div><p class="ev">Design note in the repository; nothing in it was run.</p></li>
+</ul>
+<p class="links"><a href="https://github.com/trohit920/pantograph-catenary-contact-detection">Code</a></p>
+</article>
+</div>
 </section>
 
-<section id="stack">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">03 — STACK</div>
-      <h2>Tools I reach for</h2>
-      <p class="sec-sub">Grouped by what I actually use them to build, not by popularity.</p>
-    </div>
-
-    <div class="grid g3">
-      <div class="skill reveal" style="--c:var(--blue);--c-rgb:var(--blue-rgb)">
-        <h4>Generative AI &amp; LLM</h4>
-        <div class="tags">
-          <span class="tag">Agentic RAG</span><span class="tag">LangGraph</span><span class="tag">LangChain</span>
-          <span class="tag">Hybrid retrieval</span><span class="tag">Chroma</span><span class="tag">FAISS</span>
-          <span class="tag">MCP</span><span class="tag">LLM-as-Judge</span><span class="tag">DeepEval</span>
-          <span class="tag">Uncertainty &amp; calibration</span><span class="tag">Guardrails</span>
-          <span class="tag">AWS Bedrock</span><span class="tag">GPT-4o</span><span class="tag">Transformers</span>
-        </div>
-      </div>
-      <div class="skill reveal" style="--c:var(--aqua);--c-rgb:var(--aqua-rgb)">
-        <h4>Computer Vision</h4>
-        <div class="tags">
-          <span class="tag">OpenCV</span><span class="tag">YOLOv5/v8</span><span class="tag">U-Net</span>
-          <span class="tag">Object detection</span><span class="tag">Facial landmarks</span>
-          <span class="tag">Head-pose</span><span class="tag">Segmentation</span>
-          <span class="tag">DMS/OMS/ADAS</span><span class="tag">MediaPipe</span>
-        </div>
-      </div>
-      <div class="skill reveal" style="--c:var(--violet);--c-rgb:var(--violet-rgb)">
-        <h4>Deep Learning &amp; Edge</h4>
-        <div class="tags">
-          <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
-          <span class="tag">scikit-learn</span><span class="tag">ONNX</span><span class="tag">ONNX Runtime</span>
-          <span class="tag">INT8 quantization</span><span class="tag">Pruning</span>
-          <span class="tag">TensorRT</span><span class="tag">Multi-task learning</span>
-        </div>
-      </div>
-      <div class="skill reveal" style="--c:var(--yellow);--c-rgb:var(--yellow-rgb)">
-        <h4>Data &amp; Cloud</h4>
-        <div class="tags">
-          <span class="tag">Snowflake</span><span class="tag">Snowpark</span><span class="tag">Pandas</span>
-          <span class="tag">NumPy</span><span class="tag">SciPy</span><span class="tag">Spark</span>
-          <span class="tag">Kafka</span><span class="tag">Hadoop</span><span class="tag">Azure ML</span><span class="tag">Databricks</span>
-        </div>
-      </div>
-      <div class="skill reveal" style="--c:var(--orange);--c-rgb:var(--orange-rgb)">
-        <h4>MLOps &amp; DevOps</h4>
-        <div class="tags">
-          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">MLflow</span>
-          <span class="tag">Weights &amp; Biases</span><span class="tag">Git</span><span class="tag">CI/CD</span>
-          <span class="tag">FastAPI</span><span class="tag">Langfuse</span><span class="tag">Streamlit</span>
-        </div>
-      </div>
-      <div class="skill reveal" style="--c:var(--pink);--c-rgb:var(--pink-rgb)">
-        <h4>Languages &amp; Viz</h4>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">C++</span><span class="tag">SQL</span>
-          <span class="tag">R</span><span class="tag">Java</span><span class="tag">Plotly</span>
-          <span class="tag">Matplotlib</span><span class="tag">Altair</span><span class="tag">React</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="stack" aria-labelledby="stack-h">
+<div class="wrap">
+<h2 id="stack-h">Tools I reach for</h2>
+<p class="section-intro">Grouped by what I use them to build, not by popularity.</p>
+<dl class="stack-list">
+<dt>Generative AI and LLM</dt><dd>Agentic RAG, LangGraph, LangChain, hybrid retrieval, Chroma, FAISS, MCP, LLM-as-Judge, DeepEval, uncertainty and calibration, guardrails, AWS Bedrock, GPT-4o, Transformers.</dd>
+<dt>Computer vision</dt><dd>OpenCV, YOLOv5/v8, U-Net, object detection, facial landmarks, head pose, segmentation, DMS/OMS/ADAS, MediaPipe.</dd>
+<dt>Deep learning and edge</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, ONNX, ONNX Runtime, INT8 quantization, pruning, TensorRT, multi-task learning.</dd>
+<dt>Data and cloud</dt><dd>Snowflake, Snowpark, Pandas, NumPy, SciPy, Spark, Kafka, Hadoop, Azure ML, Databricks.</dd>
+<dt>MLOps and DevOps</dt><dd>Docker, Kubernetes, MLflow, Weights &amp; Biases, Git, CI/CD, FastAPI, Langfuse, Streamlit.</dd>
+<dt>Languages and visualisation</dt><dd>Python, C++, SQL, R, Java, Plotly, Matplotlib, Altair, React.</dd>
+</dl>
+</div>
 </section>
 
-<section id="research">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">04 — RESEARCH &amp; RECOGNITION</div>
-      <h2>Publications &amp; awards</h2>
-    </div>
-
-    <div class="grid g2">
-      <div class="reveal">
-        <h3 class="col-h">Published research</h3>
-        <div class="pub">
-          <div class="t">Energy Consumption Prediction Using LSTM Models</div>
-          <div class="v">ICMLA — Intl. Conference on Machine Learning and Applications</div>
-        </div>
-        <div class="pub">
-          <div class="t">Concurrent Food Localization and Recognition</div>
-          <div class="v">KICS — Korean Institute of Communications and Information Sciences, 2017</div>
-        </div>
-        <div class="pub">
-          <div class="t">Augmentation of RGB Dataset for Improved Performance on Infrared Classifier</div>
-          <div class="v">Electronics and Information Communications Conference, 2016</div>
-        </div>
-        <div class="card" style="margin-top:26px;--c:var(--aqua);--c-rgb:var(--aqua-rgb)">
-          <h3>Languages</h3>
-          <div class="tags">
-            <span class="tag">English — fluent</span>
-            <span class="tag">Korean — professional working</span>
-            <span class="tag">Hindi — native</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal">
-        <div class="card" style="margin-bottom:16px;--c:var(--yellow);--c-rgb:var(--yellow-rgb)">
-          <h3>Recognition</h3>
-          <ul style="margin-bottom:0">
-            <li><b>Innovation Award</b> — OpenSysNet, for the pantograph monitoring system (95.5% fault-detection accuracy).</li>
-            <li><b>Employee of the Year</b> — Pittasoft, for ADAS and driver-monitoring work.</li>
-            <li><b>IEEE member</b>, active in AI/ML and computer-vision communities.</li>
-          </ul>
-        </div>
-        <div class="card" style="--c:var(--blue);--c-rgb:var(--blue-rgb)">
-          <h3>Education</h3>
-          <ul style="margin-bottom:0">
-            <li><b>M.S., Electrical Engineering &amp; Computer Science</b> — Gwangju Institute of Science and Technology (GIST), 2017. Specialization: AI and machine learning.</li>
-            <li><b>B.Tech., Electronics &amp; Communication Engineering</b> — Green Hills Engineering College, India, 2014.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="research" aria-labelledby="research-h">
+<div class="wrap">
+<h2 id="research-h">Publications and recognition</h2>
+<div class="row">
+<h3>Published research</h3>
+<ul class="plain-list">
+<li><b>Energy Consumption Prediction Using LSTM Models</b>, ICMLA, International Conference on Machine Learning and Applications.</li>
+<li><b>Concurrent Food Localization and Recognition</b>, KICS, Korean Institute of Communications and Information Sciences, 2017.</li>
+<li><b>Augmentation of RGB Dataset for Improved Performance on Infrared Classifier</b>, Electronics and Information Communications Conference, 2016.</li>
+</ul>
+<h3>Recognition</h3>
+<ul class="plain-list">
+<li><b>Innovation Award</b>, OpenSysNet, for the pantograph monitoring system.</li>
+<li><b>Employee of the Year</b>, Pittasoft, for ADAS and driver-monitoring work.</li>
+<li><b>IEEE member</b>, active in AI/ML and computer-vision communities.</li>
+</ul>
+<h3>Education</h3>
+<ul class="plain-list">
+<li><b>M.S., Electrical Engineering and Computer Science</b>, Gwangju Institute of Science and Technology (GIST), 2017. Specialization: AI and machine learning.</li>
+<li><b>B.Tech., Electronics and Communication Engineering</b>, Green Hills Engineering College, India, 2014.</li>
+</ul>
+<h3>Languages</h3>
+<p>English (fluent), Korean (professional working), Hindi (native).</p>
+</div>
+</div>
 </section>
 
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">05 — CONTACT</div>
-      <h2>Let's build something</h2>
-      <p class="sec-sub">Open to AI engineering lead and manager roles, and senior technical roles — agentic LLM systems, evaluation and reliability, or real-time vision. Based in Seoul, open to relocation.</p>
-    </div>
-    <div class="contact-grid reveal">
-      <a class="cc" href="mailto:trohit920@gmail.com">
-        <div class="k">Email</div><div class="v">trohit920@gmail.com</div>
-      </a>
-      <a class="cc" href="tel:+821020515650">
-        <div class="k">Phone</div><div class="v">+82 10-2051-5650</div>
-      </a>
-      <a class="cc" href="https://github.com/trohit920">
-        <div class="k">GitHub</div><div class="v">@trohit920</div>
-      </a>
-      <a class="cc" href="https://www.linkedin.com/in/rohit-ai/">
-        <div class="k">LinkedIn</div><div class="v">in/rohit-ai</div>
-      </a>
-      <a class="cc" href="Rohit_Thakur_Resume.pdf" download>
-        <div class="k">Résumé</div><div class="v">Download PDF ↓</div>
-      </a>
-    </div>
-  </div>
+<section id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Contact</h2>
+<p class="section-intro">Open to AI engineering lead and manager roles, and senior technical roles: agentic LLM systems, evaluation and reliability, or real-time vision. Based in Seoul, open to relocation.</p>
+<ul class="contact-list">
+<li><span class="k">Email</span><a href="mailto:trohit920@gmail.com">trohit920@gmail.com</a></li>
+<li><span class="k">Phone</span><a href="tel:+821020515650">+82 10-2051-5650</a></li>
+<li><span class="k">GitHub</span><a href="https://github.com/trohit920">github.com/trohit920</a></li>
+<li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/rohit-ai/">linkedin.com/in/rohit-ai</a></li>
+<li><span class="k">Resume</span><a href="/Rohit_Thakur_Resume.pdf" download>Download PDF</a></li>
+</ul>
+</div>
 </section>
-
-<footer>
+</main>
+<footer class="site-footer">
   <div class="wrap">
-    <div>Rohit Thakur &middot; Seoul, South Korea</div>
-    <div class="mono">built from scratch &middot; no frameworks</div>
+    <ul>
+      <li><a href="https://trohit920.github.io">trohit920.github.io</a></li>
+      <li><a href="https://github.com/trohit920">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rohit-ai/">LinkedIn</a></li>
+      <li><a href="mailto:trohit920@gmail.com">trohit920@gmail.com</a></li>
+      <li><a href="/Rohit_Thakur_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+    <p>Rohit Thakur, Seoul, South Korea.</p>
   </div>
 </footer>
-
-<script>
-(function () {
-  "use strict";
-
-  // ---- scroll reveal ----------------------------------------------------
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  // ---- highlight reel loop: no autoplay for reduced-motion users --------
-  var reelLoop = document.getElementById("reelLoop");
-  if (reelLoop && reduced) {
-    reelLoop.removeAttribute("autoplay");
-    reelLoop.pause();
-    reelLoop.setAttribute("controls", "");
-  }
-  var revealables = document.querySelectorAll(".reveal");
-  if (reduced || !("IntersectionObserver" in window)) {
-    revealables.forEach(function (el) { el.classList.add("in"); });
-  } else {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    revealables.forEach(function (el) { io.observe(el); });
-  }
-
-  // ---- scroll progress bar ----------------------------------------------
-  // A long page needs to tell you how much of it is left, or you bail early.
-  var bar = document.getElementById("bar");
-  if (bar) {
-    var ticking = false;
-    var paint = function () {
-      var max = document.documentElement.scrollHeight - window.innerHeight;
-      var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-      bar.style.width = Math.min(100, Math.max(0, pct)) + "%";
-      ticking = false;
-    };
-    window.addEventListener("scroll", function () {
-      if (!ticking) { ticking = true; window.requestAnimationFrame(paint); }
-    }, { passive: true });
-    window.addEventListener("resize", paint, { passive: true });
-    paint();
-  }
-
-  // ---- active section in the nav ----------------------------------------
-  // The nav link for whatever you are reading lights up in that section's own
-  // colour, so the page reads as chapters rather than one undifferentiated scroll.
-  var sections = document.querySelectorAll("section[id]");
-  var linkFor = {};
-  document.querySelectorAll(".navlinks a").forEach(function (a) {
-    linkFor[a.getAttribute("href").slice(1)] = a;
-  });
-  if (sections.length && "IntersectionObserver" in window) {
-    var visible = {};
-    var navio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
-      var best = null, bestRatio = 0;
-      Object.keys(visible).forEach(function (id) {
-        if (visible[id] > bestRatio) { bestRatio = visible[id]; best = id; }
-      });
-      Object.keys(linkFor).forEach(function (id) {
-        linkFor[id].classList.toggle("active", id === best);
-      });
-    }, { threshold: [0, 0.15, 0.4, 0.75], rootMargin: "-56px 0px -45% 0px" });
-    sections.forEach(function (sec) { navio.observe(sec); });
-  }
-
-  // ---- live uncertainty trace -------------------------------------------
-  // A stylised token-by-token entropy trace: low and flat while the model is
-  // on familiar ground, spiking where it starts guessing. Same shape the
-  // uncertainty project produces, rendered as an animated sparkline.
-  var canvas = document.getElementById("uq");
-  var foot = document.getElementById("uqfoot");
-  var readConf = document.getElementById("rConf");
-  var readEnt = document.getElementById("rEnt");
-  var meterConf = document.getElementById("mConf");
-  var meterEnt = document.getElementById("mEnt");
-  if (!canvas || !canvas.getContext) { return; }
-
-  var ctx = canvas.getContext("2d");
-  var WINDOW = 120;
-  var values = [];
-  var phrases = [
-    { text: "The capital of France is Paris.", spike: 0.10 },
-    { text: "The 14th element on the periodic table is silicon.", spike: 0.34 },
-    { text: "Their quarterly revenue was approximately —", spike: 0.93 },
-    { text: "The patient's dosage should be —", spike: 0.97 },
-    { text: "2 + 2 equals 4.", spike: 0.06 },
-    { text: "The population of that city in 1911 was —", spike: 0.89 }
-  ];
-  var phraseIndex = 0;
-  var charIndex = 0;
-  var tick = 0;
-  var confidence = 0.94;
-  var entropy = 0.21;
-
-  function resize() {
-    var ratio = window.devicePixelRatio || 1;
-    var rect = canvas.getBoundingClientRect();
-    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
-    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
-    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  }
-  window.addEventListener("resize", resize);
-  resize();
-
-  function nextValue() {
-    var phrase = phrases[phraseIndex];
-    var progress = charIndex / Math.max(1, phrase.text.length);
-    // Uncertainty climbs toward the end of an unanswerable phrase.
-    var base = 0.06 + phrase.spike * Math.pow(progress, 2.2);
-    var jitter = (Math.sin(tick * 0.7) + Math.sin(tick * 1.9)) * 0.022;
-    return Math.min(1, Math.max(0.02, base + jitter));
-  }
-
-  function draw() {
-    var rect = canvas.getBoundingClientRect();
-    var w = rect.width;
-    var h = rect.height;
-    ctx.clearRect(0, 0, w, h);
-
-    // baseline grid
-    ctx.strokeStyle = "rgba(255,255,255,.05)";
-    ctx.lineWidth = 1;
-    for (var g = 1; g < 4; g++) {
-      var gy = (h / 4) * g;
-      ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(w, gy); ctx.stroke();
-    }
-
-    if (values.length < 2) { return; }
-    var step = w / (WINDOW - 1);
-
-    // filled area
-    var gradient = ctx.createLinearGradient(0, 0, 0, h);
-    gradient.addColorStop(0, "rgba(217,89,38,.30)");
-    gradient.addColorStop(1, "rgba(217,89,38,0)");
-    ctx.beginPath();
-    ctx.moveTo(0, h);
-    for (var i = 0; i < values.length; i++) {
-      ctx.lineTo(i * step, h - values[i] * h * 0.86 - 6);
-    }
-    ctx.lineTo((values.length - 1) * step, h);
-    ctx.closePath();
-    ctx.fillStyle = gradient;
-    ctx.fill();
-
-    // trace
-    ctx.beginPath();
-    for (var j = 0; j < values.length; j++) {
-      var x = j * step;
-      var y = h - values[j] * h * 0.86 - 6;
-      if (j === 0) { ctx.moveTo(x, y); } else { ctx.lineTo(x, y); }
-    }
-    ctx.strokeStyle = "#d95926";
-    ctx.lineWidth = 2;
-    ctx.lineJoin = "round";
-    ctx.stroke();
-
-    // leading dot
-    var lastX = (values.length - 1) * step;
-    var lastY = h - values[values.length - 1] * h * 0.86 - 6;
-    ctx.beginPath();
-    ctx.arc(lastX, lastY, 3.4, 0, Math.PI * 2);
-    ctx.fillStyle = values[values.length - 1] > 0.55 ? "#e66767" : "#199e70";
-    ctx.fill();
-  }
-
-  function advance() {
-    tick += 1;
-    var phrase = phrases[phraseIndex];
-    charIndex += 1;
-
-    var value = nextValue();
-    values.push(value);
-    if (values.length > WINDOW) { values.shift(); }
-
-    entropy = entropy * 0.82 + value * 0.18;
-    confidence = 1 - entropy * 0.92;
-
-    readEnt.textContent = entropy.toFixed(2);
-    readConf.textContent = confidence.toFixed(2);
-    meterEnt.style.width = Math.round(entropy * 100) + "%";
-    meterConf.style.width = Math.round(confidence * 100) + "%";
-    meterConf.style.background = confidence > 0.6 ? "var(--aqua)" : "#e66767";
-
-    var shown = phrase.text.slice(0, charIndex);
-    var unsure = value > 0.55;
-    foot.textContent = shown + (unsure ? "  ▸ low confidence — abstain" : "█");
-    foot.style.color = unsure ? "#e66767" : "";
-
-    if (charIndex >= phrase.text.length + 14) {
-      phraseIndex = (phraseIndex + 1) % phrases.length;
-      charIndex = 0;
-    }
-    draw();
-  }
-
-  if (reduced) {
-    for (var k = 0; k < WINDOW; k++) {
-      values.push(0.08 + Math.abs(Math.sin(k / 9)) * 0.4);
-    }
-    draw();
-    foot.textContent = "token-level entropy — spikes where the model starts guessing";
-  } else {
-    var running = true;
-    var timer = setInterval(function () { if (running) { advance(); } }, 90);
-    document.addEventListener("visibilitychange", function () {
-      running = !document.hidden;
-    });
-    window.addEventListener("pagehide", function () { clearInterval(timer); });
-  }
-})();
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
