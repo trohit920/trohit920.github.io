@@ -221,6 +221,11 @@ img{max-width:100%}
   padding:9px var(--padx);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
   background:rgba(7,8,10,.72);
 }
+/* ---------- highlight reel loop above the project grid ---------- */
+.reel{margin:0 0 28px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.reel figcaption{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--ink-3);padding:11px 16px;border-top:1px solid var(--line)}
+.reel figcaption a{color:var(--aqua);white-space:nowrap}
 .src{margin:16px 0 0;font-family:var(--mono);font-size:13px}
 .src a{color:var(--c);display:inline-flex;align-items:center;gap:6px}
 .src a:hover{text-decoration:none;gap:10px}
@@ -458,6 +463,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
       <h2>Selected work</h2>
       <p class="sec-sub">Independent builds, each one taken far enough to produce measurements rather than a demo.</p>
     </div>
+
+    <figure class="reel reveal" id="reel">
+      <video id="reelLoop" autoplay muted loop playsinline preload="metadata" poster="media/loop-poster.jpg"
+             aria-label="A 28-second silent loop of eight projects running: agentic RAG refusing a prompt injection, an LLM uncertainty chart, POI rankings with explanations, the StreamRec API, Kursi Kushti gameplay, DawaSaathi's generic-medicine match, CabinSense driver monitoring and the pantograph design diagram.">
+        <source src="media/loop.webm" type="video/webm">
+        <source src="media/loop.mp4" type="video/mp4">
+      </video>
+      <figcaption>Eight projects re-run from scratch and recorded; partial runs and synthetic data are labelled on screen. <a href="media/highlight-reel-720p.mp4">Watch the full 5-minute reel →</a></figcaption>
+    </figure>
 
     <div class="grid g2">
       <article class="card reveal" style="--c:var(--blue);--c-rgb:var(--blue-rgb)">
@@ -772,6 +786,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
   // ---- scroll reveal ----------------------------------------------------
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---- highlight reel loop: no autoplay for reduced-motion users --------
+  var reelLoop = document.getElementById("reelLoop");
+  if (reelLoop && reduced) {
+    reelLoop.removeAttribute("autoplay");
+    reelLoop.pause();
+    reelLoop.setAttribute("controls", "");
+  }
   var revealables = document.querySelectorAll(".reveal");
   if (reduced || !("IntersectionObserver" in window)) {
     revealables.forEach(function (el) { el.classList.add("in"); });
