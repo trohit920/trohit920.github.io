@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Rohit Thakur, writing</title>
+<link>https://trohit920.github.io/blog/</link>
+<description>When should a model be trusted? Measured write-ups on LLM evaluation, agentic RAG and edge vision.</description>
+<language>en</language>
+<atom:link href="https://trohit920.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 20 Nov 2026 09:00:00 +0000</lastBuildDate>
+<item>
+<title>Where do recommender wins actually come from?</title>
+<link>https://trohit920.github.io/blog/recommender-wins-retrieval/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/recommender-wins-retrieval/</guid>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<description>On MovieLens-1M, the two-tower retriever did most of the work. The second stage (extra candidate sources plus a LambdaMART ranker) added 12% NDCG@10 for 67x the median latency, and the ranker's top feature appears to be partly a fingerprint of how I built its training data.</description>
+</item>
+<item>
+<title>From dashcam ADAS to LLM evaluation: one question for nine years</title>
+<link>https://trohit920.github.io/blog/one-question-nine-years/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/one-question-nine-years/</guid>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dashcam ADAS, edge vision on factory and railway hardware, LLM agents in manufacturing: three jobs that kept asking the same question. When should a model be trusted?</description>
+</item>
+<item>
+<title>Leading an AI-augmented build</title>
+<link>https://trohit920.github.io/blog/leading-ai-augmented-build/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/leading-ai-augmented-build/</guid>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<description>Coding agents wrote most of the code for Kursi Kushti, a live 3D browser fighting game. My job was the brief, the direction, the gates, a rule that a separate agent reviews every change and that disputes are settled by measurement, and the owner-only decisions.</description>
+</item>
+<item>
+<title>INT8 made my models 6 to 11 times slower</title>
+<link>https://trohit920.github.io/blog/int8-slower-edge-dms/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/int8-slower-edge-dms/</guid>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dynamic INT8 quantization in ONNX Runtime made two small MobileNetV3-Small classifiers 3.6 times smaller and 6 to 11 times slower on CPU. For backbones this small, dynamic INT8 is a size decision first, and its speed has to be measured.</description>
+</item>
+<item>
+<title>Running AI delivery under SAFe: what I'd keep and what I'd drop</title>
+<link>https://trohit920.github.io/blog/ai-delivery-under-safe/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/ai-delivery-under-safe/</guid>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<description>SAFe was built for feature delivery, where the work is known and the risk is in execution. Model delivery is the other way round. What I would keep from it for an AI team, and what I would drop.</description>
+</item>
+<item>
+<title>Zero leaks, two wrong answers</title>
+<link>https://trohit920.github.io/blog/rag-access-control-wrong-answers/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/rag-access-control-wrong-answers/</guid>
+<pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
+<description>Access control in a local RAG system leaked nothing, yet an under-clearance user still got confident, cited, wrong answers. A policy stops data from leaking; it does not make the answer right.</description>
+</item>
+<item>
+<title>The free uncertainty signal kept up with the expensive one</title>
+<link>https://trohit920.github.io/blog/llm-uncertainty-free-signal/</link>
+<guid isPermaLink="true">https://trohit920.github.io/blog/llm-uncertainty-free-signal/</guid>
+<pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
+<description>On a local 1.5B LLM, a free single-pass signal matched 10-sample semantic entropy at spotting wrong answers. The reason: the NLI step meant to help was merging answers that disagree.</description>
+</item>
+</channel>
+</rss>
