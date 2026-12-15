@@ -243,3 +243,7 @@ details.data-table summary { cursor: pointer; color: var(--graphite); margin-bot
 @media print {
   .skip, .reel { display: none; }
 }
+
+.post-evidence { margin: 0 0 2rem; color: var(--graphite); font-size: 0.9rem; max-width: 36rem; }
+.open-full { display: none; margin: 0.4rem 0 0; font-size: 0.9rem; }
+@media (max-width: 37.5rem) { .open-full { display: block; } }

@@ -34,9 +34,9 @@
 
 <main id="main">
   <div class="wrap"><article class="post">
-    <p class="topic">LLM evaluation, Uncertainty</p>
     <h1>The free uncertainty signal kept up with the expensive one</h1>
-    <p class="byline">Rohit Thakur, <time datetime="2026-11-19">19 November 2026</time>, 5 min read</p>
+    <p class="byline">Rohit Thakur, <time datetime="2026-11-19">19 November 2026</time>, 5 min read. Topics: LLM evaluation, uncertainty.</p>
+    <p class="post-evidence"><span class="mk mk-rep" role="img" aria-label="Reported in the repository or my own logs, not re-run here"></span>Numbers in this post come from the runs described in it; they were not re-run for the 2026 highlight reel.</p>
 
     <p class="lede">I wanted to know whether a small local LLM can tell when it is about to be wrong, and how much that knowledge costs. The method everyone reaches for, semantic entropy, takes ten extra generations and an NLI model. A number you get for free from the answer you were already generating did about as well. The interesting part is why.</p>
 
@@ -66,9 +66,10 @@
     <p>On factual questions, sequence log-probability from the single greedy pass came out on top. On maths, signals built from the samples led. In both tasks the confidence intervals overlap, so the honest reading is <b>a tie on factual QA, not a win</b>. A tie is still the headline: the free signal costs nothing beyond the answer you were already generating, while the expensive one costs ten more generations and an NLI pass.</p>
 
     <figure>
-      <img src="../img/uq-auroc-nq-open.webp" width="1400" height="1093" loading="lazy"
-        alt="Bar chart of error-detection AUROC on NQ-Open. Sequence log-prob leads at 0.945, lexical entropy 0.916, semantic entropy 0.900, with overlapping 95% intervals.">
+      <a href="../img/uq-auroc-nq-open.webp"><img src="../img/uq-auroc-nq-open.webp" width="1400" height="1093" loading="lazy"
+        alt="Bar chart of error-detection AUROC on NQ-Open. Sequence log-prob leads at 0.945, lexical entropy 0.916, semantic entropy 0.900, with overlapping 95% intervals."></a>
       <figcaption>Error-detection AUROC on NQ-Open, test split. Orange bars are free single-pass signals, blue bars need sampling. The legend overlaps the last bar in the original figure.</figcaption>
+      <p class="open-full"><a href="../img/uq-auroc-nq-open.webp">Open the full-size chart</a></p>
     </figure>
 
     <h2>The surprise: semantic clustering did not help</h2>
